@@ -11,10 +11,12 @@
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "@react-three/fiber": "^9.8.2",
     "@tailwindcss/cli": "^4.3.5",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.30.6"
+    "react-router-dom": "^6.30.6",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.9.0",
@@ -25,5 +27,18 @@
     "postcss": "^8.4.47",
     "tailwindcss": "^3.4.19",
     "vite": "^5.4.2"
-  }
+  },
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafiefahmi2905-dev/vanguard-fps-v2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rafiefahmi2905-dev/vanguard-fps-v2/issues"
+  },
+  "homepage": "https://github.com/rafiefahmi2905-dev/vanguard-fps-v2#readme"
 }
